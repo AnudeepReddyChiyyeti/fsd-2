@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MITS | Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Madanapalle Institute of Technology and Science</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="departments.html">Departments</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Welcome to MITS</h2>
+      <p>MITS is an autonomous institution and Deemed University located in Madanapalle, Andhra Pradesh, offering a wide range of undergraduate, postgraduate, and doctoral programs in engineering and sciences.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 MITS. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
+//about.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MITS | About Us</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Madanapalle Institute of Technology and Science</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="departments.html">Departments</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>About Us</h2>
+      <p>Established in 1998, MITS is recognized by UGC and AICTE. The institution is known for academic excellence and innovation in research and development. The campus is Wi-Fi enabled and equipped with state-of-the-art facilities.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 MITS. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
+//departments.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MITS | Departments</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Madanapalle Institute of Technology and Science</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="departments.html">Departments</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Departments</h2>
+      <ul>
+        <li>Computer Science and Engineering</li>
+        <li>Electronics and Communication Engineering</li>
+        <li>Electrical and Electronics Engineering</li>
+        <li>Mechanical Engineering</li>
+        <li>Civil Engineering</li>
+        <li>Artificial Intelligence and Data Science</li>
+        <li>Physics, Chemistry, Mathematics & Humanities</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 MITS. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
+//contact.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MITS | Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Madanapalle Institute of Technology and Science</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="departments.html">Departments</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Contact Information</h2>
+      <p><strong>Address:</strong> Angallu, Madanapalle, Andhra Pradesh – 517325</p>
+      <p><strong>Email:</strong> info@mits.ac.in</p>
+      <p><strong>Phone:</strong> +91-8571-280255</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 MITS. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
+css/style.css
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #004080;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 30px;
+  background-color: #ffffff;
+  margin: 20px auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  color: #004080;
+}
+
+footer {
+  text-align: center;
+  background-color: #222;
+  color: white;
+  padding: 15px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+//3a
+export default function App() {
+  return (
+    <div style={{padding:20}}>
+      <h1>Hello React!</h1>
+      <p>Setup successful 🎉</p>
+    </div>
+  );
+}
+
+//3b
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import './index.css';
+import App from './App';
+import reportWebVitals from './reportWebVitals';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
+);
+
+reportWebVitals();
+
+//Home.js:
+import React from "react";
+function Home() {
+    return (
+        <div className="container">
+            <h1>Welcome to My React App</h1>
+            <p>
+                This is the Home Page. Explore React basics!
+            </p>
+        </div>
+    );
+}
+
+export default Home;
+
+//About.js:
+About.js:
+import React from "react";
+function About() {
+    return (
+        <div className="container">
+            <h1>Welcome to About Page</h1>
+            <p>
+                This is the About Page. Explore React basics!
+            </p>
+        </div>
+    );
+}
+export default About;
+
+//contact.js:
+Contact.js:
+import React from "react";
+
+function Contact() {
+    return (
+        <div className="container">
+            <h1>Contact Us</h1>
+            <p>Email: myemail@mydomain.com</p>
+            <p>Mobile: 9191919191</p>
+            <p>You can contact us from any of above options</p>
+        </div>
+    );
+}
+export default Contact;
+
+//3c
+//RegistrationForm.js:
+import React, { useState } from "react";
+
+export default function RegistrationForm() {
+  const [form, setForm] = useState({ name: "", email: "" });
+
+  function handleChange(e) {
+    const { name, value } = e.target;
+    setForm({ ...form, [name]: value });
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    alert(`Name: ${form.name}\nEmail: ${form.email}`);
+  }
+
+  return (
+    <div style={{ padding: 20 }}>
+      <h2>Registration Form</h2>
+      <form onSubmit={handleSubmit}>
+        <label>
+          Name:{" "}
+          <input
+            type="text"
+            name="name"
+            value={form.name}
+            onChange={handleChange}
+            placeholder="Enter your name"
+            required
+          />
+        </label>
+        <br /><br />
+        <label>
+          Email:{" "}
+          <input
+            type="email"
+            name="email"
+            value={form.email}
+            onChange={handleChange}
+            placeholder="Enter your email"
+            required
+          />
+        </label>
+        <br /><br />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  );
+}
+//App.js:
+import React from "react";
+import RegistrationForm from "./components/RegistrationForm";
+
+export default function App() {
+  return (
+    <div>
+      <h1>React Form Example</h1>
+      <RegistrationForm />
+    </div>
+  );
+}
+
+
+//3e
+//PostsList.js:
+import { useState, useEffect } from "react";
+import axios from "axios";
+
+export default function PostsList() {
+  const [posts, setPosts] = useState([]);
+
+  useEffect(() => {
+    axios.get("https://jsonplaceholder.typicode.com/posts?_limit=5")
+      .then(res => setPosts(res.data))
+      .catch(err => console.error(err));
+  }, []);
+
+  return (
+    <div>
+      <h3>Posts</h3>
+      <ul>
+        {posts.map(p => <li key={p.id}><b>{p.title}</b></li>)}
+      </ul>
+    </div>
+  );
+}
+
+
+
+//App.js:
+import React from "react";
+import PostsList from "./components/PostsList";
+
+export default function App() {
+  return (
+    <div>
+      <h1>React Axios Data Fetch Example</h1>
+      <PostsList />
+    </div>
+  );
+}
